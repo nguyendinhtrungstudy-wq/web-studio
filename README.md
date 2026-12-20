@@ -18,6 +18,8 @@ npm run build
 npm run preview
 ```
 
+Vite dùng `base: './'`, nên bản build chạy được ở `/` và ở GitHub Pages `/web-studio/`. Workflow `.github/workflows/deploy-pages.yml` deploy `dist/` khi push lên `main`.
+
 ## Liên hệ
 
 - Đà Nẵng, Việt Nam

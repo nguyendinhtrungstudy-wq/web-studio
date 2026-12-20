@@ -1,3 +1,5 @@
+import { assetUrl } from "./asset";
+
 export type Mood = "daylight" | "golden" | "twilight" | "night" | "warm";
 
 export type Scene = {
@@ -20,7 +22,7 @@ export const scenes: Scene[] = [
   {
     order: 1,
     filename: "01-flow-house-facade.jpg",
-    src: "/photos/01-flow-house-facade.jpg",
+    src: assetUrl("photos/01-flow-house-facade.jpg"),
     project: "Flow House",
     projectSlug: "flow-house",
     projectFacts: "Đà Nẵng · 2022 · 225 m² · lô 4,5 × 25 m, hướng Tây",
@@ -35,7 +37,7 @@ export const scenes: Scene[] = [
   {
     order: 2,
     filename: "02-vj-house-facade.jpg",
-    src: "/photos/02-vj-house-facade.jpg",
+    src: assetUrl("photos/02-vj-house-facade.jpg"),
     project: "V+J House",
     projectSlug: "vj-house",
     projectFacts: "Đường Trần Đăng, Đà Nẵng · 2022 · 260 m² · lô 100 m², 3 tầng",
@@ -50,7 +52,7 @@ export const scenes: Scene[] = [
   {
     order: 3,
     filename: "03-dala-house-skylight.jpg",
-    src: "/photos/03-dala-house-skylight.jpg",
+    src: assetUrl("photos/03-dala-house-skylight.jpg"),
     project: "DaLa House",
     projectSlug: "dala-house",
     projectFacts: "141 Tô Hiến Thành, Đà Nẵng · 2024 · 235 m² (ArchDaily) · 3 tầng",
@@ -65,7 +67,7 @@ export const scenes: Scene[] = [
   {
     order: 4,
     filename: "04-dala-house-stair-skylight.jpg",
-    src: "/photos/04-dala-house-stair-skylight.jpg",
+    src: assetUrl("photos/04-dala-house-stair-skylight.jpg"),
     project: "DaLa House",
     projectSlug: "dala-house",
     projectFacts: "141 Tô Hiến Thành, Đà Nẵng · 2024 · 235 m² (ArchDaily) · 3 tầng",
@@ -80,7 +82,7 @@ export const scenes: Scene[] = [
   {
     order: 5,
     filename: "05-dala-house-void.jpg",
-    src: "/photos/05-dala-house-void.jpg",
+    src: assetUrl("photos/05-dala-house-void.jpg"),
     project: "DaLa House",
     projectSlug: "dala-house",
     projectFacts: "141 Tô Hiến Thành, Đà Nẵng · 2024 · 235 m² (ArchDaily) · 3 tầng",
@@ -95,7 +97,7 @@ export const scenes: Scene[] = [
   {
     order: 6,
     filename: "06-dala-house-corridor.jpg",
-    src: "/photos/06-dala-house-corridor.jpg",
+    src: assetUrl("photos/06-dala-house-corridor.jpg"),
     project: "DaLa House",
     projectSlug: "dala-house",
     projectFacts: "141 Tô Hiến Thành, Đà Nẵng · 2024 · 235 m² (ArchDaily) · 3 tầng",
@@ -110,7 +112,7 @@ export const scenes: Scene[] = [
   {
     order: 7,
     filename: "07-dala-house-courtyard-dining.jpg",
-    src: "/photos/07-dala-house-courtyard-dining.jpg",
+    src: assetUrl("photos/07-dala-house-courtyard-dining.jpg"),
     project: "DaLa House",
     projectSlug: "dala-house",
     projectFacts: "141 Tô Hiến Thành, Đà Nẵng · 2024 · 235 m² (ArchDaily) · 3 tầng",
@@ -125,7 +127,7 @@ export const scenes: Scene[] = [
   {
     order: 8,
     filename: "08-dala-house-kitchen-courtyard.jpg",
-    src: "/photos/08-dala-house-kitchen-courtyard.jpg",
+    src: assetUrl("photos/08-dala-house-kitchen-courtyard.jpg"),
     project: "DaLa House",
     projectSlug: "dala-house",
     projectFacts: "141 Tô Hiến Thành, Đà Nẵng · 2024 · 235 m² (ArchDaily) · 3 tầng",
@@ -140,7 +142,7 @@ export const scenes: Scene[] = [
   {
     order: 9,
     filename: "09-flow-house-courtyard.jpg",
-    src: "/photos/09-flow-house-courtyard.jpg",
+    src: assetUrl("photos/09-flow-house-courtyard.jpg"),
     project: "Flow House",
     projectSlug: "flow-house",
     projectFacts: "Đà Nẵng · 2022 · 225 m² · lô 4,5 × 25 m, hướng Tây",
@@ -155,7 +157,7 @@ export const scenes: Scene[] = [
   {
     order: 10,
     filename: "10-flow-house-tree-hall.jpg",
-    src: "/photos/10-flow-house-tree-hall.jpg",
+    src: assetUrl("photos/10-flow-house-tree-hall.jpg"),
     project: "Flow House",
     projectSlug: "flow-house",
     projectFacts: "Đà Nẵng · 2022 · 225 m² · lô 4,5 × 25 m, hướng Tây",
@@ -170,7 +172,7 @@ export const scenes: Scene[] = [
   {
     order: 11,
     filename: "11-flow-house-tree-swing.jpg",
-    src: "/photos/11-flow-house-tree-swing.jpg",
+    src: assetUrl("photos/11-flow-house-tree-swing.jpg"),
     project: "Flow House",
     projectSlug: "flow-house",
     projectFacts: "Đà Nẵng · 2022 · 225 m² · lô 4,5 × 25 m, hướng Tây",
@@ -185,7 +187,7 @@ export const scenes: Scene[] = [
   {
     order: 12,
     filename: "12-flow-house-indoor-tree.jpg",
-    src: "/photos/12-flow-house-indoor-tree.jpg",
+    src: assetUrl("photos/12-flow-house-indoor-tree.jpg"),
     project: "Flow House",
     projectSlug: "flow-house",
     projectFacts: "Đà Nẵng · 2022 · 225 m² · lô 4,5 × 25 m, hướng Tây",
@@ -200,7 +202,7 @@ export const scenes: Scene[] = [
   {
     order: 13,
     filename: "13-flow-house-upper-corridor.jpg",
-    src: "/photos/13-flow-house-upper-corridor.jpg",
+    src: assetUrl("photos/13-flow-house-upper-corridor.jpg"),
     project: "Flow House",
     projectSlug: "flow-house",
     projectFacts: "Đà Nẵng · 2022 · 225 m² · lô 4,5 × 25 m, hướng Tây",
@@ -215,7 +217,7 @@ export const scenes: Scene[] = [
   {
     order: 14,
     filename: "14-flow-house-stair.jpg",
-    src: "/photos/14-flow-house-stair.jpg",
+    src: assetUrl("photos/14-flow-house-stair.jpg"),
     project: "Flow House",
     projectSlug: "flow-house",
     projectFacts: "Đà Nẵng · 2022 · 225 m² · lô 4,5 × 25 m, hướng Tây",
@@ -230,7 +232,7 @@ export const scenes: Scene[] = [
   {
     order: 15,
     filename: "15-house-studio-courtyard.jpg",
-    src: "/photos/15-house-studio-courtyard.jpg",
+    src: assetUrl("photos/15-house-studio-courtyard.jpg"),
     project: "House + Studio",
     projectSlug: "house-studio",
     projectFacts: "Đường Mỹ Thị, Đà Nẵng · 2023 · 385 m² · lô 180 m²",
@@ -245,7 +247,7 @@ export const scenes: Scene[] = [
   {
     order: 16,
     filename: "16-lantern-house-breeze-block-court.jpg",
-    src: "/photos/16-lantern-house-breeze-block-court.jpg",
+    src: assetUrl("photos/16-lantern-house-breeze-block-court.jpg"),
     project: "The Lantern House",
     projectSlug: "lantern-house",
     projectFacts: "Việt Nam (Đà Nẵng) · 2024 · 220 m²",
@@ -260,7 +262,7 @@ export const scenes: Scene[] = [
   {
     order: 17,
     filename: "17-lantern-house-balcony.jpg",
-    src: "/photos/17-lantern-house-balcony.jpg",
+    src: assetUrl("photos/17-lantern-house-balcony.jpg"),
     project: "The Lantern House",
     projectSlug: "lantern-house",
     projectFacts: "Việt Nam (Đà Nẵng) · 2024 · 220 m²",
@@ -275,7 +277,7 @@ export const scenes: Scene[] = [
   {
     order: 18,
     filename: "18-flow-house-living.jpg",
-    src: "/photos/18-flow-house-living.jpg",
+    src: assetUrl("photos/18-flow-house-living.jpg"),
     project: "Flow House",
     projectSlug: "flow-house",
     projectFacts: "Đà Nẵng · 2022 · 225 m² · lô 4,5 × 25 m, hướng Tây",
@@ -290,7 +292,7 @@ export const scenes: Scene[] = [
   {
     order: 19,
     filename: "19-flow-house-living-room.jpg",
-    src: "/photos/19-flow-house-living-room.jpg",
+    src: assetUrl("photos/19-flow-house-living-room.jpg"),
     project: "Flow House",
     projectSlug: "flow-house",
     projectFacts: "Đà Nẵng · 2022 · 225 m² · lô 4,5 × 25 m, hướng Tây",
@@ -305,7 +307,7 @@ export const scenes: Scene[] = [
   {
     order: 20,
     filename: "20-house-studio-living.jpg",
-    src: "/photos/20-house-studio-living.jpg",
+    src: assetUrl("photos/20-house-studio-living.jpg"),
     project: "House + Studio",
     projectSlug: "house-studio",
     projectFacts: "Đường Mỹ Thị, Đà Nẵng · 2023 · 385 m² · lô 180 m²",
@@ -320,7 +322,7 @@ export const scenes: Scene[] = [
   {
     order: 21,
     filename: "21-slope-house-living.jpg",
-    src: "/photos/21-slope-house-living.jpg",
+    src: assetUrl("photos/21-slope-house-living.jpg"),
     project: "SLOPE House",
     projectSlug: "slope-house",
     projectFacts: "Tôn Đản, Đà Nẵng · 2022 · 140 m² · lô dốc ~20°, 2 mặt tiền",
@@ -335,7 +337,7 @@ export const scenes: Scene[] = [
   {
     order: 22,
     filename: "22-slope-house-kitchen-dining.jpg",
-    src: "/photos/22-slope-house-kitchen-dining.jpg",
+    src: assetUrl("photos/22-slope-house-kitchen-dining.jpg"),
     project: "SLOPE House",
     projectSlug: "slope-house",
     projectFacts: "Tôn Đản, Đà Nẵng · 2022 · 140 m² · lô dốc ~20°, 2 mặt tiền",
@@ -350,7 +352,7 @@ export const scenes: Scene[] = [
   {
     order: 23,
     filename: "23-vj-house-living.jpg",
-    src: "/photos/23-vj-house-living.jpg",
+    src: assetUrl("photos/23-vj-house-living.jpg"),
     project: "V+J House",
     projectSlug: "vj-house",
     projectFacts: "Đường Trần Đăng, Đà Nẵng · 2022 · 260 m² · lô 100 m², 3 tầng",
@@ -365,7 +367,7 @@ export const scenes: Scene[] = [
   {
     order: 24,
     filename: "24-vj-house-glass-stair.jpg",
-    src: "/photos/24-vj-house-glass-stair.jpg",
+    src: assetUrl("photos/24-vj-house-glass-stair.jpg"),
     project: "V+J House",
     projectSlug: "vj-house",
     projectFacts: "Đường Trần Đăng, Đà Nẵng · 2022 · 260 m² · lô 100 m², 3 tầng",
@@ -380,7 +382,7 @@ export const scenes: Scene[] = [
   {
     order: 25,
     filename: "25-vj-house-bedroom.jpg",
-    src: "/photos/25-vj-house-bedroom.jpg",
+    src: assetUrl("photos/25-vj-house-bedroom.jpg"),
     project: "V+J House",
     projectSlug: "vj-house",
     projectFacts: "Đường Trần Đăng, Đà Nẵng · 2022 · 260 m² · lô 100 m², 3 tầng",
@@ -395,7 +397,7 @@ export const scenes: Scene[] = [
   {
     order: 26,
     filename: "26-dala-house-living-warm.jpg",
-    src: "/photos/26-dala-house-living-warm.jpg",
+    src: assetUrl("photos/26-dala-house-living-warm.jpg"),
     project: "DaLa House",
     projectSlug: "dala-house",
     projectFacts: "141 Tô Hiến Thành, Đà Nẵng · 2024 · 235 m² (ArchDaily) · 3 tầng",
@@ -410,7 +412,7 @@ export const scenes: Scene[] = [
   {
     order: 27,
     filename: "27-lantern-house-stair-glow.jpg",
-    src: "/photos/27-lantern-house-stair-glow.jpg",
+    src: assetUrl("photos/27-lantern-house-stair-glow.jpg"),
     project: "The Lantern House",
     projectSlug: "lantern-house",
     projectFacts: "Việt Nam (Đà Nẵng) · 2024 · 220 m²",
@@ -425,7 +427,7 @@ export const scenes: Scene[] = [
   {
     order: 28,
     filename: "28-dala-house-bedroom.jpg",
-    src: "/photos/28-dala-house-bedroom.jpg",
+    src: assetUrl("photos/28-dala-house-bedroom.jpg"),
     project: "DaLa House",
     projectSlug: "dala-house",
     projectFacts: "141 Tô Hiến Thành, Đà Nẵng · 2024 · 235 m² (ArchDaily) · 3 tầng",
@@ -440,7 +442,7 @@ export const scenes: Scene[] = [
   {
     order: 29,
     filename: "29-slope-house-bedroom.jpg",
-    src: "/photos/29-slope-house-bedroom.jpg",
+    src: assetUrl("photos/29-slope-house-bedroom.jpg"),
     project: "SLOPE House",
     projectSlug: "slope-house",
     projectFacts: "Tôn Đản, Đà Nẵng · 2022 · 140 m² · lô dốc ~20°, 2 mặt tiền",
@@ -455,7 +457,7 @@ export const scenes: Scene[] = [
   {
     order: 30,
     filename: "30-house-studio-kitchen.jpg",
-    src: "/photos/30-house-studio-kitchen.jpg",
+    src: assetUrl("photos/30-house-studio-kitchen.jpg"),
     project: "House + Studio",
     projectSlug: "house-studio",
     projectFacts: "Đường Mỹ Thị, Đà Nẵng · 2023 · 385 m² · lô 180 m²",
@@ -470,7 +472,7 @@ export const scenes: Scene[] = [
   {
     order: 31,
     filename: "31-lantern-house-living-evening.jpg",
-    src: "/photos/31-lantern-house-living-evening.jpg",
+    src: assetUrl("photos/31-lantern-house-living-evening.jpg"),
     project: "The Lantern House",
     projectSlug: "lantern-house",
     projectFacts: "Việt Nam (Đà Nẵng) · 2024 · 220 m²",
@@ -485,7 +487,7 @@ export const scenes: Scene[] = [
   {
     order: 32,
     filename: "32-flow-house-twilight.jpg",
-    src: "/photos/32-flow-house-twilight.jpg",
+    src: assetUrl("photos/32-flow-house-twilight.jpg"),
     project: "Flow House",
     projectSlug: "flow-house",
     projectFacts: "Đà Nẵng · 2022 · 225 m² · lô 4,5 × 25 m, hướng Tây",
@@ -500,7 +502,7 @@ export const scenes: Scene[] = [
   {
     order: 33,
     filename: "33-lantern-house-night.jpg",
-    src: "/photos/33-lantern-house-night.jpg",
+    src: assetUrl("photos/33-lantern-house-night.jpg"),
     project: "The Lantern House",
     projectSlug: "lantern-house",
     projectFacts: "Việt Nam (Đà Nẵng) · 2024 · 220 m²",

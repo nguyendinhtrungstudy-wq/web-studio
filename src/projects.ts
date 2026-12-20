@@ -1,3 +1,5 @@
+import { assetUrl } from "./asset";
+
 export type Project = {
   slug: string;
   name: string;
@@ -17,7 +19,7 @@ export const projects: Project[] = [
     area: "225 m²",
     summary:
       "Ngôi nhà hẹp hướng Tây, nơi gió, bóng nắng và những đường cong trắng tạo nên cảm giác mát dịu.",
-    cover: "/photos/01-flow-house-facade.jpg",
+    cover: assetUrl("photos/01-flow-house-facade.jpg"),
   },
   {
     slug: "vj-house",
@@ -27,7 +29,7 @@ export const projects: Project[] = [
     area: "260 m²",
     summary:
       "Khối nhà ba tầng trên lô đất nhỏ, mặt tiền trắng điêu khắc và khoảng vườn len vào từng tầng.",
-    cover: "/photos/02-vj-house-facade.jpg",
+    cover: assetUrl("photos/02-vj-house-facade.jpg"),
   },
   {
     slug: "dala-house",
@@ -37,7 +39,7 @@ export const projects: Project[] = [
     area: "235 m²",
     summary:
       "Giếng trời, cầu thang trắng và sân trong đưa ánh sáng đi sâu vào lòng nhà.",
-    cover: "/photos/03-dala-house-skylight.jpg",
+    cover: assetUrl("photos/03-dala-house-skylight.jpg"),
   },
   {
     slug: "house-studio",
@@ -47,7 +49,7 @@ export const projects: Project[] = [
     area: "385 m²",
     summary:
       "Nhà ở kết hợp studio, xoay quanh sân trong và những mảng tường cong đón bóng lá.",
-    cover: "/photos/15-house-studio-courtyard.jpg",
+    cover: assetUrl("photos/15-house-studio-courtyard.jpg"),
   },
   {
     slug: "lantern-house",
@@ -57,7 +59,7 @@ export const projects: Project[] = [
     area: "220 m²",
     summary:
       "Ngôi nhà như chiếc đèn lồng: tường gạch thông gió ban ngày, ánh vàng ấm khi đêm xuống.",
-    cover: "/photos/33-lantern-house-night.jpg",
+    cover: assetUrl("photos/33-lantern-house-night.jpg"),
   },
   {
     slug: "slope-house",
@@ -67,7 +69,7 @@ export const projects: Project[] = [
     area: "—",
     summary:
       "Không gian sống mở ra vườn, với phòng khách, bếp và phòng ngủ nhìn thẳng vào cây xanh.",
-    cover: "/photos/21-slope-house-living.jpg",
+    cover: assetUrl("photos/21-slope-house-living.jpg"),
   },
 ];
 
