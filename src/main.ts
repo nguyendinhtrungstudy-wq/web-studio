@@ -97,6 +97,10 @@ class Journey {
   running = false;
   hintHidden = false;
   painting = false;
+  lastInteraction = 0;
+  lastTs = 0;
+  ignoreScroll = false;
+  autoScrollY = 0;
 
   constructor(root: HTMLElement) {
     this.root = root;
@@ -138,24 +142,16 @@ class Journey {
         <h1 id="chapter-title"><span></span><span></span></h1>
         <p class="scene-meta"><strong id="scene-title"></strong><span id="scene-caption"></span></p>
       </div>
-      <div class="cards">
-        <a class="card" id="next-card" href="#/">
-          <img id="next-thumb" alt="" />
-          <div>
-            <small>Tiếp theo</small>
-            <b id="next-title"></b>
-            <em id="next-caption"></em>
-          </div>
+      <div class="scene-aside">
+        <a class="next-scene" id="next-card" href="#/">
+          <small>Tiếp theo</small>
+          <b id="next-title"></b>
+          <em id="next-caption"></em>
         </a>
-        <div class="progress-card">
-          <div>
-            <b id="scene-index">01</b>
-            <span id="scene-mood">Ánh sáng ban ngày</span>
-          </div>
-          <div>
-            <b>33</b>
-            <span>khung hình</span>
-          </div>
+        <div class="scene-count">
+          <b id="scene-index">01</b>
+          <span> / 33 · </span>
+          <span id="scene-mood">Ánh sáng ban ngày</span>
         </div>
       </div>
       <div class="rail" aria-hidden="true">
@@ -171,14 +167,27 @@ class Journey {
 
     this.ui.querySelector("#next-card")?.addEventListener("click", (event) => {
       event.preventDefault();
+      this.markInteraction();
       this.goTo(Math.min(SCENE_COUNT - 1, this.shown + 1));
     });
   }
 
   bind() {
-    window.addEventListener("scroll", () => this.hideHint(), { passive: true });
+    const interact = () => this.markInteraction();
+    window.addEventListener("wheel", interact, { passive: true });
+    window.addEventListener("touchstart", interact, { passive: true });
+    window.addEventListener("touchmove", interact, { passive: true });
+    window.addEventListener("pointerdown", interact);
+    window.addEventListener("scroll", () => {
+      this.hideHint();
+      const autoplaying = performance.now() - this.lastInteraction >= 5000;
+      const matchesAuto = Math.abs(window.scrollY - this.autoScrollY) < 2;
+      if (this.ignoreScroll || (autoplaying && matchesAuto)) return;
+      this.markInteraction();
+    }, { passive: true });
     window.addEventListener("keydown", (event) => {
       if (!this.running) return;
+      this.markInteraction();
       if (event.key === "ArrowDown" || event.key === "PageDown") {
         event.preventDefault();
         this.goTo(Math.min(SCENE_COUNT - 1, Math.round(this.display) + 1));
@@ -188,6 +197,18 @@ class Journey {
         this.goTo(Math.max(0, Math.round(this.display) - 1));
       }
     });
+    this.ui.addEventListener("click", (event) => {
+      const target = event.target as HTMLElement | null;
+      if (target?.closest("a")) this.markInteraction();
+    });
+  }
+
+  markInteraction() {
+    this.lastInteraction = performance.now();
+  }
+
+  reducedMotion() {
+    return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   }
 
   hideHint() {
@@ -205,13 +226,19 @@ class Journey {
   }
 
   goTo(index: number) {
-    window.scrollTo({ top: index * this.sceneHeight(), behavior: "smooth" });
+    this.markInteraction();
+    this.autoScrollY = index * this.sceneHeight();
+    window.scrollTo({ top: this.autoScrollY, behavior: "smooth" });
   }
 
   async start() {
+    cancelAnimationFrame(this.raf);
     this.running = true;
     this.root.classList.remove("hidden");
     document.body.style.overflow = "";
+    this.lastInteraction = performance.now();
+    this.lastTs = 0;
+    this.autoScrollY = window.scrollY;
     preloadAround(0);
     await whenReady(loadImage(0));
     this.paint(0, true);
@@ -224,11 +251,27 @@ class Journey {
     this.root.classList.add("hidden");
   }
 
+  maybeAutoAdvance(now: number, dt: number) {
+    if (this.reducedMotion()) return;
+    if (now - this.lastInteraction < 5000) return;
+    const max = (SCENE_COUNT - 1) * this.sceneHeight();
+    this.autoScrollY = Math.min(max, this.autoScrollY + 0.075 * this.sceneHeight() * dt);
+    this.ignoreScroll = true;
+    window.scrollTo(0, this.autoScrollY);
+    window.setTimeout(() => {
+      this.ignoreScroll = false;
+    }, 80);
+  }
+
   loop = () => {
     if (!this.running) return;
+    const now = performance.now();
+    const dt = this.lastTs ? Math.min(0.05, (now - this.lastTs) / 1000) : 0;
+    this.lastTs = now;
+    if (now - this.lastInteraction >= 5000) this.maybeAutoAdvance(now, dt);
+    else this.autoScrollY = window.scrollY;
     const target = this.target();
-    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    this.display += (target - this.display) * (reduced ? 1 : 0.18);
+    this.display += (target - this.display) * (this.reducedMotion() ? 1 : 0.18);
     if (Math.abs(target - this.display) < 0.0008) this.display = target;
     this.paint(this.display, false);
     this.raf = requestAnimationFrame(this.loop);
@@ -272,10 +315,11 @@ class Journey {
     const canBlend = nextReady && nextIndex !== index && this.shown === index;
     const blend = canBlend ? frac : 0;
 
+    const drift = this.reducedMotion() ? 0 : (Math.sin(performance.now() / 9000) * 0.5 + 0.5) * 0.025;
     this.layerA.style.opacity = "1";
     this.layerB.style.opacity = String(blend);
-    this.layerA.style.transform = `scale(${1.05 + frac * 0.05})`;
-    this.layerB.style.transform = `scale(${1.08 - blend * 0.03})`;
+    this.layerA.style.transform = `scale(${1.04 + frac * 0.04 + drift})`;
+    this.layerB.style.transform = `scale(${1.07 - blend * 0.03 + drift})`;
 
     const rail = this.ui.querySelector<HTMLElement>("#rail-dot");
     if (rail) rail.style.top = `${(position / (SCENE_COUNT - 1)) * 100}%`;
@@ -300,13 +344,8 @@ class Journey {
     if (sceneCaption) sceneCaption.textContent = scene.caption;
     const indexEl = this.ui.querySelector("#scene-index");
     if (indexEl) indexEl.textContent = pad(scene.order);
-    const thumb = this.ui.querySelector<HTMLImageElement>("#next-thumb");
     const nextTitle = this.ui.querySelector("#next-title");
     const nextCaption = this.ui.querySelector("#next-caption");
-    if (thumb) {
-      thumb.src = next.src;
-      thumb.alt = next.title;
-    }
     if (nextTitle) nextTitle.textContent = next.title;
     if (nextCaption) nextCaption.textContent = next.project;
   }
