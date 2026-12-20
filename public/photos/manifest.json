@@ -1,0 +1,738 @@
+{
+  "studio": "NAW Studio",
+  "location": "Đà Nẵng, Việt Nam",
+  "lead_architect": "Đinh Bình Nguyên (Dinh Binh Nguyen)",
+  "note": "Ảnh thuộc bản quyền nhiếp ảnh gia/NAW Studio; dùng cho bản demo chào hàng, cần xin phép trước khi xuất bản công khai.",
+  "count": 33,
+  "photos": [
+    {
+      "order": 1,
+      "filename": "01-flow-house-facade.jpg",
+      "project": "Flow House",
+      "project_facts": "Đà Nẵng · 2022 · 225 m² · lô 4,5 × 25 m, hướng Tây",
+      "title_vi": "Mặt tiền Flow House",
+      "caption_vi": "Khối trắng uốn cong dưới bầu trời xanh, mở đầu hành trình.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1174,
+      "aspect_ratio": 1.635,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1223
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/6274/f90a/a2d7/6a1e/9c5c/d6fe/large_jpg/2.jpg",
+      "source_page": "https://www.archdaily.com/981477/flow-house-naw-studio",
+      "photographer": "Nguyen Dinh"
+    },
+    {
+      "order": 2,
+      "filename": "02-vj-house-facade.jpg",
+      "project": "V+J House",
+      "project_facts": "Đường Trần Đăng, Đà Nẵng · 2022 · 260 m² · lô 100 m², 3 tầng",
+      "title_vi": "Mặt tiền V+J House",
+      "caption_vi": "Mảng tường trắng điêu khắc, cây xanh và nắng sớm bên góc phố.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1280,
+      "aspect_ratio": 1.5,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1333
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/67f8/c6f7/5de4/7f00/017f/8709/large_jpg/1.jpg",
+      "source_page": "https://www.archdaily.com/1029015/v-plus-j-house-naw-studio",
+      "photographer": "DinhR"
+    },
+    {
+      "order": 3,
+      "filename": "03-dala-house-skylight.jpg",
+      "project": "DaLa House",
+      "project_facts": "141 Tô Hiến Thành, Đà Nẵng · 2024 · 235 m² (ArchDaily) · 3 tầng",
+      "title_vi": "Giếng trời DaLa House",
+      "caption_vi": "Ngước nhìn ô trời qua giếng trời, ánh sáng đổ xuống những bậc bê tông.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1280,
+      "aspect_ratio": 1.5,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1333
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/67d0/47a5/f49b/6a00/01f4/ab09/large_jpg/4.jpg",
+      "source_page": "https://www.archdaily.com/1027850/dala-house-naw-studio",
+      "photographer": "DinhR"
+    },
+    {
+      "order": 4,
+      "filename": "04-dala-house-stair-skylight.jpg",
+      "project": "DaLa House",
+      "project_facts": "141 Tô Hiến Thành, Đà Nẵng · 2024 · 235 m² (ArchDaily) · 3 tầng",
+      "title_vi": "Cầu thang & giếng trời",
+      "caption_vi": "Những nhịp thang trắng dẫn lên khoảng trời phía trên.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": 1.778,
+      "orientation_source": "portrait (cropped to 16:9)",
+      "crop_box_in_source": [
+        0,
+        638,
+        2000,
+        1763
+      ],
+      "source_dimensions": [
+        2000,
+        2667
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/67d0/47a8/f49b/6a00/01f4/ab10/large_jpg/15.jpg",
+      "source_page": "https://www.archdaily.com/1027850/dala-house-naw-studio",
+      "photographer": "DinhR"
+    },
+    {
+      "order": 5,
+      "filename": "05-dala-house-void.jpg",
+      "project": "DaLa House",
+      "project_facts": "141 Tô Hiến Thành, Đà Nẵng · 2024 · 235 m² (ArchDaily) · 3 tầng",
+      "title_vi": "Khoảng thông tầng",
+      "caption_vi": "Các lớp sàn trắng xếp chồng, ánh sáng len qua từng ô cửa.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": 1.778,
+      "orientation_source": "portrait (cropped to 16:9)",
+      "crop_box_in_source": [
+        0,
+        938,
+        2000,
+        2063
+      ],
+      "source_dimensions": [
+        2000,
+        3001
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/67d0/47a9/f49b/6a00/01f4/ab14/large_jpg/24.jpg",
+      "source_page": "https://www.archdaily.com/1027850/dala-house-naw-studio",
+      "photographer": "DinhR"
+    },
+    {
+      "order": 6,
+      "filename": "06-dala-house-corridor.jpg",
+      "project": "DaLa House",
+      "project_facts": "141 Tô Hiến Thành, Đà Nẵng · 2024 · 235 m² (ArchDaily) · 3 tầng",
+      "title_vi": "Hành lang bên sân trong",
+      "caption_vi": "Lối đi dọc mảng gỗ ấm, mở ra khu vườn trong nhà.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1440,
+      "aspect_ratio": 1.333,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1500
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/67d0/47a6/f49b/6a00/01f4/ab0a/large_jpg/7.1.jpg",
+      "source_page": "https://www.archdaily.com/1027850/dala-house-naw-studio",
+      "photographer": "DinhR"
+    },
+    {
+      "order": 7,
+      "filename": "07-dala-house-courtyard-dining.jpg",
+      "project": "DaLa House",
+      "project_facts": "141 Tô Hiến Thành, Đà Nẵng · 2024 · 235 m² (ArchDaily) · 3 tầng",
+      "title_vi": "Sân trong & bàn ăn",
+      "caption_vi": "Khoảng vườn giữa nhà, nơi bữa cơm nhìn ra cây xanh.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1440,
+      "aspect_ratio": 1.333,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1500
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/67d0/47a7/f49b/6a00/01f4/ab0b/large_jpg/7.2.jpg",
+      "source_page": "https://www.archdaily.com/1027850/dala-house-naw-studio",
+      "photographer": "DinhR"
+    },
+    {
+      "order": 8,
+      "filename": "08-dala-house-kitchen-courtyard.jpg",
+      "project": "DaLa House",
+      "project_facts": "141 Tô Hiến Thành, Đà Nẵng · 2024 · 235 m² (ArchDaily) · 3 tầng",
+      "title_vi": "Bếp mở ra sân trong",
+      "caption_vi": "Mặt bếp gỗ và cây xanh giữa lòng giếng trời.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1440,
+      "aspect_ratio": 1.333,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1500
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/67d0/47a8/f49b/6a00/01f4/ab0f/large_jpg/12.jpg",
+      "source_page": "https://www.archdaily.com/1027850/dala-house-naw-studio",
+      "photographer": "DinhR"
+    },
+    {
+      "order": 9,
+      "filename": "09-flow-house-courtyard.jpg",
+      "project": "Flow House",
+      "project_facts": "Đà Nẵng · 2022 · 225 m² · lô 4,5 × 25 m, hướng Tây",
+      "title_vi": "Sân trong Flow House",
+      "caption_vi": "Khoảng sân nhỏ trồng cây, ánh sáng dịu chảy vào nhà.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1653,
+      "aspect_ratio": 1.162,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1722
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/6274/f90a/1b6f/3a01/6a83/3e4d/large_jpg/4.jpg",
+      "source_page": "https://www.archdaily.com/981477/flow-house-naw-studio",
+      "photographer": "Nguyen Dinh"
+    },
+    {
+      "order": 10,
+      "filename": "10-flow-house-tree-hall.jpg",
+      "project": "Flow House",
+      "project_facts": "Đà Nẵng · 2022 · 225 m² · lô 4,5 × 25 m, hướng Tây",
+      "title_vi": "Sảnh cây xanh",
+      "caption_vi": "Cây xanh đứng giữa nhà, bên cạnh bức tường lam bê tông.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1280,
+      "aspect_ratio": 1.5,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1333
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/6274/f910/1b6f/3a01/6a83/3e4e/large_jpg/10.jpg",
+      "source_page": "https://www.archdaily.com/981477/flow-house-naw-studio",
+      "photographer": "Nguyen Dinh"
+    },
+    {
+      "order": 11,
+      "filename": "11-flow-house-tree-swing.jpg",
+      "project": "Flow House",
+      "project_facts": "Đà Nẵng · 2022 · 225 m² · lô 4,5 × 25 m, hướng Tây",
+      "title_vi": "Sân cây & xích đu",
+      "caption_vi": "Tán cây xanh và chiếc xích đu mây bên ô cửa tròn.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1280,
+      "aspect_ratio": 1.5,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1333
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/6274/f918/a2d7/6a1e/9c5c/d706/large_jpg/18.jpg",
+      "source_page": "https://www.archdaily.com/981477/flow-house-naw-studio",
+      "photographer": "Nguyen Dinh"
+    },
+    {
+      "order": 12,
+      "filename": "12-flow-house-indoor-tree.jpg",
+      "project": "Flow House",
+      "project_facts": "Đà Nẵng · 2022 · 225 m² · lô 4,5 × 25 m, hướng Tây",
+      "title_vi": "Góc cây trong nhà",
+      "caption_vi": "Thân cây vươn dưới mái kính, kết nối trong và ngoài.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1280,
+      "aspect_ratio": 1.5,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1333
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/6274/f916/1b6f/3a01/6a83/3e55/large_jpg/25.jpg",
+      "source_page": "https://www.archdaily.com/981477/flow-house-naw-studio",
+      "photographer": "Nguyen Dinh"
+    },
+    {
+      "order": 13,
+      "filename": "13-flow-house-upper-corridor.jpg",
+      "project": "Flow House",
+      "project_facts": "Đà Nẵng · 2022 · 225 m² · lô 4,5 × 25 m, hướng Tây",
+      "title_vi": "Hành lang tầng trên",
+      "caption_vi": "Lan can mảnh nhìn xuống khoảng xanh, tường gạch trắng mộc.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1285,
+      "aspect_ratio": 1.494,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1339
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/6274/f918/a2d7/6a64/315a/e526/large_jpg/22.jpg",
+      "source_page": "https://www.archdaily.com/981477/flow-house-naw-studio",
+      "photographer": "Nguyen Dinh"
+    },
+    {
+      "order": 14,
+      "filename": "14-flow-house-stair.jpg",
+      "project": "Flow House",
+      "project_facts": "Đà Nẵng · 2022 · 225 m² · lô 4,5 × 25 m, hướng Tây",
+      "title_vi": "Cầu thang bê tông",
+      "caption_vi": "Mảng bê tông xám nghiêng bên cầu thang, cây xanh dưới chân thang.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": 1.778,
+      "orientation_source": "portrait (cropped to 16:9)",
+      "crop_box_in_source": [
+        0,
+        1088,
+        2000,
+        2213
+      ],
+      "source_dimensions": [
+        2000,
+        3000
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/6274/f915/1b6f/3a01/6a83/3e51/large_jpg/8.jpg",
+      "source_page": "https://www.archdaily.com/981477/flow-house-naw-studio",
+      "photographer": "Nguyen Dinh"
+    },
+    {
+      "order": 15,
+      "filename": "15-house-studio-courtyard.jpg",
+      "project": "House + Studio",
+      "project_facts": "Đường Mỹ Thị, Đà Nẵng · 2023 · 385 m² · lô 180 m²",
+      "title_vi": "Sân trong House + Studio",
+      "caption_vi": "Bóng lá đổ lên tường trắng, khoảng sân sỏi yên tĩnh.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": 1.778,
+      "orientation_source": "portrait (cropped to 16:9)",
+      "crop_box_in_source": [
+        0,
+        936,
+        2000,
+        2061
+      ],
+      "source_dimensions": [
+        2000,
+        2996
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/67e6/abf2/910c/d100/0174/322f/large_jpg/30.jpg",
+      "source_page": "https://www.archdaily.com/1028540/house-plus-studio-naw-studio",
+      "photographer": "DinhR"
+    },
+    {
+      "order": 16,
+      "filename": "16-lantern-house-breeze-block-court.jpg",
+      "project": "The Lantern House",
+      "project_facts": "Việt Nam (Đà Nẵng) · 2024 · 220 m²",
+      "title_vi": "Sân trong tường gạch bông",
+      "caption_vi": "Tường gạch thông gió xám và vệt nắng sọc trên nền sân.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1440,
+      "aspect_ratio": 1.333,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1500
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/67d8/36b6/57f4/e100/01f2/9c33/large_jpg/41.jpg",
+      "source_page": "https://www.archdaily.com/1028051/the-lantern-house-naw-studio",
+      "photographer": "DinhR"
+    },
+    {
+      "order": 17,
+      "filename": "17-lantern-house-balcony.jpg",
+      "project": "The Lantern House",
+      "project_facts": "Việt Nam (Đà Nẵng) · 2024 · 220 m²",
+      "title_vi": "Ban công nhìn xuống sân",
+      "caption_vi": "Khung nhìn từ trên cao xuống khoảng sân có cây xanh.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1440,
+      "aspect_ratio": 1.333,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1500
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/67d8/36b5/57f4/e100/01f2/9c28/large_jpg/15.1.jpg",
+      "source_page": "https://www.archdaily.com/1028051/the-lantern-house-naw-studio",
+      "photographer": "DinhR"
+    },
+    {
+      "order": 18,
+      "filename": "18-flow-house-living.jpg",
+      "project": "Flow House",
+      "project_facts": "Đà Nẵng · 2022 · 225 m² · lô 4,5 × 25 m, hướng Tây",
+      "title_vi": "Không gian sinh hoạt",
+      "caption_vi": "Tường trắng tinh, ô thoáng tròn và ánh sáng chan hòa.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1280,
+      "aspect_ratio": 1.5,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1333
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/6274/f918/1b6f/3a01/6a83/3e57/large_jpg/17.jpg",
+      "source_page": "https://www.archdaily.com/981477/flow-house-naw-studio",
+      "photographer": "Nguyen Dinh"
+    },
+    {
+      "order": 19,
+      "filename": "19-flow-house-living-room.jpg",
+      "project": "Flow House",
+      "project_facts": "Đà Nẵng · 2022 · 225 m² · lô 4,5 × 25 m, hướng Tây",
+      "title_vi": "Phòng khách Flow House",
+      "caption_vi": "Sofa trầm, cây xanh và giếng trời vuông trên trần.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1280,
+      "aspect_ratio": 1.5,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1333
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/6274/f910/a2d7/6a1e/9c5c/d702/large_jpg/9.jpg",
+      "source_page": "https://www.archdaily.com/981477/flow-house-naw-studio",
+      "photographer": "Nguyen Dinh"
+    },
+    {
+      "order": 20,
+      "filename": "20-house-studio-living.jpg",
+      "project": "House + Studio",
+      "project_facts": "Đường Mỹ Thị, Đà Nẵng · 2023 · 385 m² · lô 180 m²",
+      "title_vi": "Phòng khách tường cong",
+      "caption_vi": "Đường cong mềm mại ôm lấy phòng khách sáng thoáng.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1282,
+      "aspect_ratio": 1.498,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1335
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/67e6/abf0/910c/d100/0174/322a/large_jpg/12.jpg",
+      "source_page": "https://www.archdaily.com/1028540/house-plus-studio-naw-studio",
+      "photographer": "DinhR"
+    },
+    {
+      "order": 21,
+      "filename": "21-slope-house-living.jpg",
+      "project": "SLOPE House",
+      "project_facts": "Tôn Đản, Đà Nẵng · 2022 · 140 m² · lô dốc ~20°, 2 mặt tiền",
+      "title_vi": "Phòng khách SLOPE House",
+      "caption_vi": "Sofa xám nhìn ra khu vườn xanh qua khung cửa lớn.",
+      "mood": "daylight",
+      "width": 1600,
+      "height": 1068,
+      "aspect_ratio": 1.498,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        1600,
+        1068
+      ],
+      "source_image_url": "https://static-4.happynest.vn/storage/uploads/2023/12/xay-tren-dat-doc-20-do-nha-2-tang-van-dep-va-tien-nghi-hoan-thien-voi-15-ty-dong_5.jpg",
+      "source_page": "https://happynest.vn/chuyen-nha/100068266/xay-tren-dat-doc-20-do-nha-2-tang-van-dep-va-tien-nghi-hoan-thien-voi-15-ty-dong",
+      "photographer": null
+    },
+    {
+      "order": 22,
+      "filename": "22-slope-house-kitchen-dining.jpg",
+      "project": "SLOPE House",
+      "project_facts": "Tôn Đản, Đà Nẵng · 2022 · 140 m² · lô dốc ~20°, 2 mặt tiền",
+      "title_vi": "Bếp & bàn ăn",
+      "caption_vi": "Bếp tối giản mở ra sân vườn, đèn thả ấm áp.",
+      "mood": "daylight",
+      "width": 1600,
+      "height": 1068,
+      "aspect_ratio": 1.498,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        1600,
+        1068
+      ],
+      "source_image_url": "https://static-6.happynest.vn/storage/uploads/2023/12/xay-tren-dat-doc-20-do-nha-2-tang-van-dep-va-tien-nghi-hoan-thien-voi-15-ty-dong_6.jpg",
+      "source_page": "https://happynest.vn/chuyen-nha/100068266/xay-tren-dat-doc-20-do-nha-2-tang-van-dep-va-tien-nghi-hoan-thien-voi-15-ty-dong",
+      "photographer": null
+    },
+    {
+      "order": 23,
+      "filename": "23-vj-house-living.jpg",
+      "project": "V+J House",
+      "project_facts": "Đường Trần Đăng, Đà Nẵng · 2022 · 260 m² · lô 100 m², 3 tầng",
+      "title_vi": "Phòng khách V+J House",
+      "caption_vi": "Gỗ ấm, sofa tối màu và khoảng vườn nhỏ bên hiên.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1280,
+      "aspect_ratio": 1.5,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1333
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/67f8/c6f8/5de4/7f00/017f/870b/large_jpg/10.jpg",
+      "source_page": "https://www.archdaily.com/1029015/v-plus-j-house-naw-studio",
+      "photographer": "DinhR"
+    },
+    {
+      "order": 24,
+      "filename": "24-vj-house-glass-stair.jpg",
+      "project": "V+J House",
+      "project_facts": "Đường Trần Đăng, Đà Nẵng · 2022 · 260 m² · lô 100 m², 3 tầng",
+      "title_vi": "Cầu thang kính",
+      "caption_vi": "Cầu thang trắng sau lớp kính, ánh sáng nhẹ nhàng.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1305,
+      "aspect_ratio": 1.471,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1359
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/67f8/c6fa/5de4/7f00/017f/8717/large_jpg/49.jpg",
+      "source_page": "https://www.archdaily.com/1029015/v-plus-j-house-naw-studio",
+      "photographer": "DinhR"
+    },
+    {
+      "order": 25,
+      "filename": "25-vj-house-bedroom.jpg",
+      "project": "V+J House",
+      "project_facts": "Đường Trần Đăng, Đà Nẵng · 2022 · 260 m² · lô 100 m², 3 tầng",
+      "title_vi": "Phòng ngủ V+J House",
+      "caption_vi": "Gam màu be dịu, ánh sáng tự nhiên qua ô cửa cao.",
+      "mood": "daylight",
+      "width": 1920,
+      "height": 1280,
+      "aspect_ratio": 1.5,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1333
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/67f8/c6fa/5de4/7f00/017f/8719/large_jpg/50.jpg",
+      "source_page": "https://www.archdaily.com/1029015/v-plus-j-house-naw-studio",
+      "photographer": "DinhR"
+    },
+    {
+      "order": 26,
+      "filename": "26-dala-house-living-warm.jpg",
+      "project": "DaLa House",
+      "project_facts": "141 Tô Hiến Thành, Đà Nẵng · 2024 · 235 m² (ArchDaily) · 3 tầng",
+      "title_vi": "Phòng khách gỗ ấm",
+      "caption_vi": "Gỗ dài, ánh đèn hắt ấm áp chạy dọc trần.",
+      "mood": "golden",
+      "width": 1920,
+      "height": 1440,
+      "aspect_ratio": 1.333,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1500
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/67d0/47a5/f49b/6a00/01f4/ab08/large_jpg/3.jpg",
+      "source_page": "https://www.archdaily.com/1027850/dala-house-naw-studio",
+      "photographer": "DinhR"
+    },
+    {
+      "order": 27,
+      "filename": "27-lantern-house-stair-glow.jpg",
+      "project": "The Lantern House",
+      "project_facts": "Việt Nam (Đà Nẵng) · 2024 · 220 m²",
+      "title_vi": "Cầu thang ánh đèn",
+      "caption_vi": "Những khe đèn vàng dọc tường, cầu thang gỗ tĩnh lặng.",
+      "mood": "golden",
+      "width": 1920,
+      "height": 1440,
+      "aspect_ratio": 1.333,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1500
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/67d8/36b5/57f4/e100/01f2/9c29/large_jpg/15.jpg",
+      "source_page": "https://www.archdaily.com/1028051/the-lantern-house-naw-studio",
+      "photographer": "DinhR"
+    },
+    {
+      "order": 28,
+      "filename": "28-dala-house-bedroom.jpg",
+      "project": "DaLa House",
+      "project_facts": "141 Tô Hiến Thành, Đà Nẵng · 2024 · 235 m² (ArchDaily) · 3 tầng",
+      "title_vi": "Phòng ngủ DaLa House",
+      "caption_vi": "Góc nghỉ ngơi với đèn ngủ vàng và cửa kính ra vườn.",
+      "mood": "golden",
+      "width": 1920,
+      "height": 1440,
+      "aspect_ratio": 1.333,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1500
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/67d0/47a8/f49b/6a00/01f4/ab12/large_jpg/17.jpg",
+      "source_page": "https://www.archdaily.com/1027850/dala-house-naw-studio",
+      "photographer": "DinhR"
+    },
+    {
+      "order": 29,
+      "filename": "29-slope-house-bedroom.jpg",
+      "project": "SLOPE House",
+      "project_facts": "Tôn Đản, Đà Nẵng · 2022 · 140 m² · lô dốc ~20°, 2 mặt tiền",
+      "title_vi": "Phòng ngủ nhìn ra vườn",
+      "caption_vi": "Giường thấp bên cửa sổ lớn, cây xanh phía ngoài.",
+      "mood": "daylight",
+      "width": 1600,
+      "height": 1068,
+      "aspect_ratio": 1.498,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        1600,
+        1068
+      ],
+      "source_image_url": "https://static-2.happynest.vn/storage/uploads/2023/12/xay-tren-dat-doc-20-do-nha-2-tang-van-dep-va-tien-nghi-hoan-thien-voi-15-ty-dong_11.jpg",
+      "source_page": "https://happynest.vn/chuyen-nha/100068266/xay-tren-dat-doc-20-do-nha-2-tang-van-dep-va-tien-nghi-hoan-thien-voi-15-ty-dong",
+      "photographer": null
+    },
+    {
+      "order": 30,
+      "filename": "30-house-studio-kitchen.jpg",
+      "project": "House + Studio",
+      "project_facts": "Đường Mỹ Thị, Đà Nẵng · 2023 · 385 m² · lô 180 m²",
+      "title_vi": "Bếp lúc chiều muộn",
+      "caption_vi": "Ánh sáng dịu qua cửa chớp, không gian bếp trầm ấm.",
+      "mood": "golden",
+      "width": 1920,
+      "height": 1282,
+      "aspect_ratio": 1.498,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1335
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/67e6/abf2/910c/d100/0174/3230/large_jpg/42.jpg",
+      "source_page": "https://www.archdaily.com/1028540/house-plus-studio-naw-studio",
+      "photographer": "DinhR"
+    },
+    {
+      "order": 31,
+      "filename": "31-lantern-house-living-evening.jpg",
+      "project": "The Lantern House",
+      "project_facts": "Việt Nam (Đà Nẵng) · 2024 · 220 m²",
+      "title_vi": "Phòng khách về đêm",
+      "caption_vi": "Không gian trầm tối, ô cửa sáng mở ra sân trong xanh.",
+      "mood": "twilight",
+      "width": 1920,
+      "height": 1280,
+      "aspect_ratio": 1.5,
+      "orientation_source": "landscape (native)",
+      "crop_box_in_source": null,
+      "source_dimensions": [
+        2000,
+        1333
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/67d8/36b5/57f4/e100/01f2/9c25/large_jpg/9.jpg",
+      "source_page": "https://www.archdaily.com/1028051/the-lantern-house-naw-studio",
+      "photographer": "DinhR"
+    },
+    {
+      "order": 32,
+      "filename": "32-flow-house-twilight.jpg",
+      "project": "Flow House",
+      "project_facts": "Đà Nẵng · 2022 · 225 m² · lô 4,5 × 25 m, hướng Tây",
+      "title_vi": "Flow House lúc chạng vạng",
+      "caption_vi": "Bầu trời tím xanh ôm lấy khối nhà trắng uốn cong.",
+      "mood": "twilight",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": 1.778,
+      "orientation_source": "portrait (cropped to 16:9)",
+      "crop_box_in_source": [
+        0,
+        422,
+        2000,
+        1547
+      ],
+      "source_dimensions": [
+        2000,
+        1969
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/6274/f90b/a2d7/6a1e/9c5c/d6ff/large_jpg/3.jpg",
+      "source_page": "https://www.archdaily.com/981477/flow-house-naw-studio",
+      "photographer": "Nguyen Dinh"
+    },
+    {
+      "order": 33,
+      "filename": "33-lantern-house-night.jpg",
+      "project": "The Lantern House",
+      "project_facts": "Việt Nam (Đà Nẵng) · 2024 · 220 m²",
+      "title_vi": "The Lantern House về đêm",
+      "caption_vi": "Ngôi nhà như chiếc đèn lồng, ánh vàng ấm trong đêm xanh.",
+      "mood": "twilight",
+      "width": 1920,
+      "height": 1080,
+      "aspect_ratio": 1.778,
+      "orientation_source": "portrait (cropped to 16:9)",
+      "crop_box_in_source": [
+        0,
+        938,
+        2000,
+        2063
+      ],
+      "source_dimensions": [
+        2000,
+        3000
+      ],
+      "source_image_url": "https://images.adsttc.com/media/images/67d8/36b4/57f4/e100/01f2/9c23/large_jpg/3.jpg",
+      "source_page": "https://www.archdaily.com/1028051/the-lantern-house-naw-studio",
+      "photographer": "DinhR"
+    }
+  ],
+  "dropped": [
+    {
+      "filename": "33-slope-house-dusk.jpg",
+      "reason": "only 1068px wide after 16:9 crop from a portrait source; would look soft full-screen"
+    }
+  ]
+}
